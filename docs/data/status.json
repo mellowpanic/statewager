@@ -1,19 +1,19 @@
 {
-  "data_updated_at": "2026-12-10T23:05:13Z",
-  "data_hash": "0cf5f00e50594184",
+  "data_updated_at": "2026-12-11T23:44:40Z",
+  "data_hash": "6f17c5ed33f002a5",
   "peer_latest_month": "2026-11",
   "state_count": 10,
-  "state_month_rows": 259,
-  "detail_rows": 3362,
+  "state_month_rows": 261,
+  "detail_rows": 3406,
   "states": {
     "illinois": {
       "name": "Illinois",
       "earliest_month": "2025-03",
-      "latest_month": "2026-09",
-      "months": 19,
-      "lag_months": 2,
+      "latest_month": "2026-10",
+      "months": 20,
+      "lag_months": 1,
       "has_details": true,
-      "detail_rows": 276
+      "detail_rows": 291
     },
     "indiana": {
       "name": "Indiana",
@@ -27,11 +27,11 @@
     "iowa": {
       "name": "Iowa",
       "earliest_month": "2024-07",
-      "latest_month": "2026-10",
-      "months": 28,
-      "lag_months": 1,
+      "latest_month": "2026-11",
+      "months": 29,
+      "lag_months": 0,
       "has_details": true,
-      "detail_rows": 832
+      "detail_rows": 861
     },
     "kansas": {
       "name": "Kansas",
