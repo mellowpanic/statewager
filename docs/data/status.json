@@ -1,9 +1,9 @@
 {
-  "data_updated_at": "2026-12-11T23:44:40Z",
-  "data_hash": "6f17c5ed33f002a5",
+  "data_updated_at": "2026-12-17T00:19:28Z",
+  "data_hash": "65ea0ac52f1e16c4",
   "peer_latest_month": "2026-11",
   "state_count": 10,
-  "state_month_rows": 261,
+  "state_month_rows": 262,
   "detail_rows": 3406,
   "states": {
     "illinois": {
@@ -54,9 +54,9 @@
     "mississippi": {
       "name": "Mississippi",
       "earliest_month": "2025-03",
-      "latest_month": "2026-10",
-      "months": 20,
-      "lag_months": 1,
+      "latest_month": "2026-11",
+      "months": 21,
+      "lag_months": 0,
       "has_details": false,
       "detail_rows": 0
     },
